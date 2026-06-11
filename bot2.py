@@ -41,7 +41,7 @@ class TurnierAnmeldungView(discord.ui.View):
 
     def erstelle_embed(self):
         embed = discord.Embed(
-            title="📅 Fc Katalonia Matchday", 
+            title="📅 Illyrian XI Matchday", 
             description=f"ℹ️ **Termin:** {self.info_text}\n\nKlicke unten auf **Teilnehmen**, um dich einzutragen!", 
             color=discord.Color.blue()
         )
